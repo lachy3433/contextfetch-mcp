@@ -4,6 +4,8 @@ Web search and clean, LLM-ready Markdown for AI agents: $1 per 1,000 searches, a
 
 [![npm](https://img.shields.io/npm/v/@contextfetch/mcp)](https://www.npmjs.com/package/@contextfetch/mcp) [![MCP registry](https://img.shields.io/badge/MCP_registry-dev.contextfetch%2Fmcp-1f6f70)](https://registry.modelcontextprotocol.io/v0/servers?search=contextfetch) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-lachy3433-contextfetch-mcp-a5f9cfa0/badge.svg)](https://www.tensorblock.co/mcp/servers/github-lachy3433-contextfetch-mcp-a5f9cfa0)
+
 ```bash
 claude mcp add contextfetch -- npx -y @contextfetch/mcp
 ```
